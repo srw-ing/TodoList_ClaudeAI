@@ -1,0 +1,138 @@
+# Page snapshot
+
+```yaml
+- generic [active]:
+  - generic:
+    - complementary:
+      - generic:
+        - generic:
+          - generic:
+            - img
+          - generic:
+            - heading [level=1]: TodoList
+            - paragraph: Stay organized
+      - navigation:
+        - paragraph: Menu
+        - link:
+          - /url: /
+          - img
+          - generic: Today
+        - link:
+          - /url: /upcoming
+          - img
+          - generic: Upcoming
+        - link:
+          - /url: /history
+          - img
+          - generic: History
+        - link:
+          - /url: /settings
+          - img
+          - generic: Settings
+      - generic:
+        - generic:
+          - paragraph: Quick Tip
+          - paragraph: Use the star icon to mark your Top 3 focus tasks for the day.
+    - generic:
+      - main:
+        - generic:
+          - generic:
+            - generic:
+              - heading [level=2]: Good afternoon!
+              - paragraph: Saturday, February 14
+            - button:
+              - img
+              - text: Add Task
+          - generic:
+            - generic:
+              - generic:
+                - generic:
+                  - paragraph: "0"
+                  - paragraph: Due Today
+                - generic:
+                  - img
+            - generic:
+              - generic:
+                - generic:
+                  - paragraph: "0"
+                  - paragraph: Overdue
+                - generic:
+                  - img
+            - generic:
+              - generic:
+                - generic:
+                  - paragraph: "0"
+                  - paragraph: Upcoming
+                - generic:
+                  - img
+            - generic:
+              - generic:
+                - generic:
+                  - paragraph: "0"
+                  - paragraph: Done Today
+                - generic:
+                  - img
+          - generic:
+            - generic:
+              - heading [level=3]: Tasks (1)
+              - generic:
+                - combobox:
+                  - generic: Priority
+                  - img
+                - button:
+                  - img
+            - generic:
+              - generic:
+                - generic:
+                  - checkbox
+                - generic:
+                  - generic:
+                    - paragraph: Test task
+                    - generic: Medium
+                - generic:
+                  - button:
+                    - img
+                  - button:
+                    - img
+  - region "Notifications alt+T"
+  - button "Open Next.js Dev Tools" [ref=e6] [cursor=pointer]:
+    - img [ref=e7]
+  - alert
+  - dialog "New Task" [ref=e11]:
+    - heading "New Task" [level=2] [ref=e13]
+    - generic [ref=e14]:
+      - textbox "Task title" [ref=e16]: Test task
+      - textbox "Description (optional)" [ref=e18]
+      - generic [ref=e19]:
+        - generic [ref=e20]:
+          - generic [ref=e21]: Priority
+          - combobox [ref=e22]:
+            - generic: Medium
+            - img
+          - combobox [ref=e23]
+        - generic [ref=e24]:
+          - generic [ref=e25]: Due Date
+          - textbox [ref=e26]
+      - generic [ref=e28]:
+        - generic [ref=e29]: Repeat
+        - combobox [ref=e30]:
+          - generic: No repeat
+          - img
+        - combobox [ref=e31]
+      - generic [ref=e32]:
+        - generic [ref=e33]: Category
+        - combobox [ref=e34]:
+          - img
+        - combobox [ref=e35]
+      - generic [ref=e36]:
+        - generic [ref=e37]: Tags
+        - button "Add Tag" [ref=e39]:
+          - img
+          - text: Add Tag
+      - generic [ref=e40]:
+        - button "Cancel" [ref=e41]
+        - button "Save Task" [ref=e42]
+    - button "Close" [ref=e43]:
+      - img
+      - generic [ref=e44]: Close
+```

@@ -1,0 +1,96 @@
+# Page snapshot
+
+```yaml
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - complementary "Main navigation" [ref=e3]:
+      - generic [ref=e5]:
+        - img [ref=e7]
+        - generic [ref=e10]:
+          - heading "TodoList" [level=1] [ref=e11]
+          - paragraph [ref=e12]: Stay organized
+      - navigation [ref=e13]:
+        - paragraph [ref=e14]: Menu
+        - link "Today" [ref=e15] [cursor=pointer]:
+          - /url: /
+          - img [ref=e16]
+          - generic [ref=e19]: Today
+        - link "Upcoming" [ref=e20] [cursor=pointer]:
+          - /url: /upcoming
+          - img [ref=e21]
+          - generic [ref=e23]: Upcoming
+        - link "History" [ref=e24] [cursor=pointer]:
+          - /url: /history
+          - img [ref=e25]
+          - generic [ref=e28]: History
+        - link "Settings" [ref=e29] [cursor=pointer]:
+          - /url: /settings
+          - img [ref=e30]
+          - generic [ref=e33]: Settings
+      - generic [ref=e35]:
+        - paragraph [ref=e36]: Quick Tip
+        - paragraph [ref=e37]: Use the star icon to mark your Top 3 focus tasks for the day.
+    - main [ref=e39]:
+      - generic [ref=e40]:
+        - generic [ref=e41]:
+          - generic [ref=e42]:
+            - heading "Good afternoon!" [level=2] [ref=e43]
+            - paragraph [ref=e44]: Saturday, February 14
+          - button "Add Task" [ref=e45]:
+            - img
+            - text: Add Task
+        - generic [ref=e46]:
+          - generic [ref=e48]:
+            - generic [ref=e49]:
+              - paragraph [ref=e50]: "0"
+              - paragraph [ref=e51]: Due Today
+            - img [ref=e53]
+          - generic [ref=e56]:
+            - generic [ref=e57]:
+              - paragraph [ref=e58]: "0"
+              - paragraph [ref=e59]: Overdue
+            - img [ref=e61]
+          - generic [ref=e64]:
+            - generic [ref=e65]:
+              - paragraph [ref=e66]: "0"
+              - paragraph [ref=e67]: Upcoming
+            - img [ref=e69]
+          - generic [ref=e73]:
+            - generic [ref=e74]:
+              - paragraph [ref=e75]: "0"
+              - paragraph [ref=e76]: Done Today
+            - img [ref=e78]
+        - generic [ref=e81]:
+          - generic [ref=e82]:
+            - img [ref=e84]
+            - heading "Welcome to TodoList!" [level=3] [ref=e87]
+            - paragraph [ref=e88]: "Your personal task manager to stay organized and productive. Here's how to get started:"
+          - generic [ref=e89]:
+            - generic [ref=e90]:
+              - img [ref=e92]
+              - generic [ref=e94]:
+                - paragraph [ref=e95]: Create Tasks
+                - paragraph [ref=e96]: Click "Add Task" to create tasks with title, priority, due date, and categories.
+            - generic [ref=e97]:
+              - img [ref=e99]
+              - generic [ref=e102]:
+                - paragraph [ref=e103]: Complete Tasks
+                - paragraph [ref=e104]: Check the box next to a task to mark it done. Undo anytime if needed.
+            - generic [ref=e105]:
+              - img [ref=e107]
+              - generic [ref=e111]:
+                - paragraph [ref=e112]: Focus Mode
+                - paragraph [ref=e113]: Star up to 3 tasks as your daily focus to prioritize what matters most.
+            - generic [ref=e114]:
+              - img [ref=e116]
+              - generic [ref=e119]:
+                - paragraph [ref=e120]: Organize
+                - paragraph [ref=e121]: Use categories and tags to keep tasks organized. Set priorities to stay on track.
+          - button "Create Your First Task" [ref=e123]:
+            - img
+            - text: Create Your First Task
+  - region "Notifications alt+T"
+  - button "Open Next.js Dev Tools" [ref=e129] [cursor=pointer]:
+    - img [ref=e130]
+  - alert [ref=e133]
+```

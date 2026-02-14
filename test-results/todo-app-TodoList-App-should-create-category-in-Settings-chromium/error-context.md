@@ -1,0 +1,73 @@
+# Page snapshot
+
+```yaml
+- generic [ref=e1]:
+  - generic [ref=e2]:
+    - complementary "Main navigation" [ref=e3]:
+      - generic [ref=e5]:
+        - img [ref=e7]
+        - generic [ref=e10]:
+          - heading "TodoList" [level=1] [ref=e11]
+          - paragraph [ref=e12]: Stay organized
+      - navigation [ref=e13]:
+        - paragraph [ref=e14]: Menu
+        - link "Today" [ref=e15] [cursor=pointer]:
+          - /url: /
+          - img [ref=e16]
+          - generic [ref=e19]: Today
+        - link "Upcoming" [ref=e20] [cursor=pointer]:
+          - /url: /upcoming
+          - img [ref=e21]
+          - generic [ref=e23]: Upcoming
+        - link "History" [ref=e24] [cursor=pointer]:
+          - /url: /history
+          - img [ref=e25]
+          - generic [ref=e28]: History
+        - link "Settings" [ref=e29] [cursor=pointer]:
+          - /url: /settings
+          - img [ref=e30]
+          - generic [ref=e33]: Settings
+      - generic [ref=e35]:
+        - paragraph [ref=e36]: Quick Tip
+        - paragraph [ref=e37]: Use the star icon to mark your Top 3 focus tasks for the day.
+    - main [ref=e39]:
+      - generic [ref=e40]:
+        - generic [ref=e41]:
+          - img [ref=e43]
+          - generic [ref=e46]:
+            - heading "Settings" [level=2] [ref=e47]
+            - paragraph [ref=e48]: Manage categories, tags, and preferences
+        - generic [ref=e49]:
+          - generic [ref=e50]:
+            - img [ref=e51]
+            - heading "Categories" [level=3] [ref=e53]
+          - generic [ref=e54]:
+            - heading "Categories" [level=3] [ref=e55]
+            - generic [ref=e56]:
+              - textbox "New category name" [ref=e57]: Work
+              - generic [ref=e58]:
+                - 'button "Select color #3B82F6" [active] [ref=e59]'
+                - 'button "Select color #10B981" [ref=e60]'
+                - 'button "Select color #8B5CF6" [ref=e61]'
+                - 'button "Select color #EF4444" [ref=e62]'
+                - 'button "Select color #F59E0B" [ref=e63]'
+                - 'button "Select color #EC4899" [ref=e64]'
+                - 'button "Select color #14B8A6" [ref=e65]'
+                - 'button "Select color #6B7280" [ref=e66]'
+              - button [ref=e67]:
+                - img
+            - generic [ref=e70]:
+              - generic [ref=e72]: Uncategorized
+              - generic [ref=e73]: (default)
+        - generic [ref=e74]:
+          - generic [ref=e75]:
+            - img [ref=e76]
+            - heading "Tags" [level=3] [ref=e79]
+          - generic [ref=e80]:
+            - img [ref=e82]
+            - paragraph [ref=e85]: No tags created yet. Tags are created when you add them to tasks.
+  - region "Notifications alt+T"
+  - button "Open Next.js Dev Tools" [ref=e91] [cursor=pointer]:
+    - img [ref=e92]
+  - alert [ref=e95]
+```
